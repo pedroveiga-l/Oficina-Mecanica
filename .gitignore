@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+dados_oficina.json
+dados_oficina.json.bak
